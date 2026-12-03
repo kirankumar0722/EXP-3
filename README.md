@@ -70,6 +70,7 @@ To control the status of the given lamp by using two-way switches.
 
 <img width="1599" height="936" alt="WhatsApp Image 2026-12-03 at 6 19 46 PM (1)" src="https://github.com/user-attachments/assets/6b8bd593-f8bf-432b-85ae-0f26eb55c30a" />
 
+<img width="1600" height="837" alt="WhatsApp Image 2026-12-03 at 6 19 46 PM (2)" src="https://github.com/user-attachments/assets/a4226908-02ae-4607-b4f6-99504713628e" />
 
 ## SIMULATION USING PROTEUS
 
